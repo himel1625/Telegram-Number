@@ -1,0 +1,2 @@
+``python tele.py
+``
